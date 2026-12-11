@@ -32,4 +32,4 @@ I developed this interactive Power BI dashboard to explore the Madrid housing ma
 To transform property-level data into an interactive analytical solution that helps explore pricing patterns, compare housing segments, and understand how property characteristics relate to real estate valuations.
 
 **Dashboard Screenshot**
-![Dashboard]()
+![Dashboard](https://github.com/mayankchandel1106/Madrid_House_Properties_Comparison_Analysis_Dashboard/blob/main/Madrid_House_Analysis_Dashboard_Screenshot.png)
